@@ -1,8 +1,8 @@
 {
   "id": "com.universaltill.button-nosale",
   "name": "No Sale",
-  "version": "1.0.2",
-  "description": "Adds a No Sale button to the sale screen: pressing it publishes a drawer-release request handled by an in-process WASM module, so every no-sale drawer opening is audited.",
+  "version": "1.1.0",
+  "description": "Adds a No Sale button to the sale screen. Pressing it runs the till's own No Sale: the cash drawer opens, a manager PIN is asked when the cashier may not open it, and every opening is counted on the day's report.",
   "author": "Universal Till",
   "website": "https://universaltill.com",
   "canonical_type": "button",
@@ -20,6 +20,7 @@
       "type": "button",
       "key": "no-sale",
       "label": "No Sale",
+      "target_action": "core:no_sale",
       "sort_order": 1,
       "trigger_event": "button.nosale.pressed"
     }
